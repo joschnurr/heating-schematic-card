@@ -1,3 +1,5 @@
+<img src="docs/images/logo.png" alt="" width="110" align="right">
+
 # Heating Schematic Card
 
 **Deine Heizungsanlage als lebendiges Schaubild in Home Assistant.** Vorhandene Bauteile einschalten, Sensoren auswählen, fertig.
