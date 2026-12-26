@@ -1,6 +1,6 @@
 {
   "name": "heating-schematic-card",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Heating system schematic card for Home Assistant",
   "license": "MIT",
   "repository": "github:joschnurr/heating-schematic-card",
