@@ -1,3 +1,5 @@
+<img src="docs/images/logo.png" alt="" width="110" align="right">
+
 # Heating Schematic Card
 
 [![Validate](https://github.com/joschnurr/heating-schematic-card/actions/workflows/validate.yml/badge.svg)](https://github.com/joschnurr/heating-schematic-card/actions/workflows/validate.yml)
