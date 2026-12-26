@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Logo in the README, no changes to the card itself
+
 ## 0.2.0
 
 First public version.
