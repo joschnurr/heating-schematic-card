@@ -1,0 +1,21 @@
+name: Bug report / Fehler melden
+description: Something is drawn wrong or does not work (English or German / Deutsch oder Englisch)
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happens, and what did you expect? / Was passiert, was wäre richtig?
+      description: A screenshot helps a lot. / Ein Bildschirmfoto hilft sehr.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Card configuration (YAML) / Konfiguration der Karte
+      render: yaml
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Card version and Home Assistant version / Version der Karte und von Home Assistant
+    validations:
+      required: true
